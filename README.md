@@ -1,0 +1,1 @@
+# Fullstack-stock-trading-platform
